@@ -10,7 +10,7 @@ Here is a list of OLEDs that have been tested.
 
 <br>
 
-[0.91 inch 128x32 DIY More - 4-wire](0.91-inch-128x32-DIY-More---4-wire)
+[0.91 inch 128x32 DIY More - 4-wire](0.91-inch-128x32-DIY-More---4-wire) - No conversion required | SSD1306
 
 ### 0.96 inch 128x64
 
@@ -20,7 +20,7 @@ Here is a list of OLEDs that have been tested.
 
 <br>
 
-[0.96 inch 128x64 No Name - 4-wire](0.96-inch-128x64-No-Name---4-wire)
+[0.96 inch 128x64 No Name - 4-wire](0.96-inch-128x64-No-Name---4-wire) - No conversion required | SSD1306
 
 ### 2.23 inch 128x32
 
@@ -30,7 +30,7 @@ Here is a list of OLEDs that have been tested.
 
 <br>
 
-[2.23 inch 128x32 Jhongjy Tech - 7-wire](2.23-inch-128x32-OLED-by-Jhongjy-Tech)
+[2.23 inch 128x32 Jhongjy Tech - 7-wire](2.23-inch-128x32-OLED-by-Jhongjy-Tech) - Conversion required | SSD1305
 
 ### 2.42 inch 128x64
 
@@ -40,7 +40,7 @@ Here is a list of OLEDs that have been tested.
 
 <br>
 
-[2.42 inch 128x64 DIY More - 7-wire](2.42-inch-128x64---DIY-More-7-wire)
+[2.42 inch 128x64 DIY More - 7-wire](2.42-inch-128x64---DIY-More-7-wire) - Conversion required | SSD1309
 
 <img src="https://i.ebayimg.com/images/g/ft0AAOSwvcFcQM5b/s-l1600.jpg" align="left" height="64" width="64">
 
@@ -48,7 +48,7 @@ Here is a list of OLEDs that have been tested.
 
 <br>
 
-[2.42 inch 128x64 No Name - 7-wire](2.42-inch-128x64-No-Name---7-wire)
+[2.42 inch 128x64 No Name - 7-wire](2.42-inch-128x64-No-Name---7-wire) - Conversion required | SSH1106
 
 ## Not Working
 

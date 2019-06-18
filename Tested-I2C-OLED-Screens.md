@@ -2,7 +2,7 @@
 
 ### 0.91 inch 128x32
 
-0.91 inch 128x32 DIY More - 4-wire - working without modification
+0.91 inch 128x32 DIY More - 4-wire
 
 ### 0.96 inch 128x64
 0.96 inch 128x64 No Name - 4-wire

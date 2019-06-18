@@ -6,16 +6,35 @@
 
 ### 0.96 inch 128x64
 
+<img src="https://i.ebayimg.com/images/g/h5cAAOSwmYFcfWEW/s-l1600.jpg" align="left" height="64" width="64">
+
+<img src="https://i.ebayimg.com/images/g/V0kAAOSwHN9cfWEZ/s-l1600.jpg" align="left" height="64" width="64">
+
+<br>
+
 [0.96 inch 128x64 No Name - 4-wire](0.96-inch-128x64-No-Name---4-wire)
 
 ### 2.23 inch 128x32
+
+<img src="https://i.ebayimg.com/images/g/XhAAAOSwa69bIQ-g/s-l1600.jpg" align="left" height="64" width="64">
+
+<img src="https://i.ebayimg.com/images/g/-lUAAOSwf~JbIQ-k/s-l1600.jpg" align="left" height="64" width="64">
+
+<br>
+
 [2.23 inch 128x32 Jhongjy Tech - 7-wire](2.23-inch-128x32-OLED-by-Jhongjy-Tech)
 
 ### 2.24 inch 128x64
 
-2.24 inch 128x64 No Name - 7-wire
+<img src="https://i.ebayimg.com/images/g/~EgAAOSw6jJcTBjw/s-l1600.jpg" align="left" height="64" width="64">
+
+<img src="https://i.ebayimg.com/images/g/JNAAAOSwydZcTBjz/s-l1600.jpg" align="left" height="64" width="64">
+
+<br>
 
 [2.24 inch 128x64 DIY More - 7-wire](2.42-inch-128x64---DIY-More---7-wire)
+
+2.24 inch 128x64 No Name - 7-wire
 
 ## OLED - Not Working
 0.96 inch 128x64 No Name - 7-wire

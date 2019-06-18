@@ -8,7 +8,7 @@
 0.96 inch 128x64 No Name - 4-wire
 
 ### 2.23 inch 128x32
-[2.23 inch 128x32 Jhongjy Tech - 7-wire](../2.23-inch-128x32-OLED-Screen---Jhongjy-Tech---Convert-to-I2C)
+[2.23 inch 128x32 Jhongjy Tech - 7-wire](2.23-inch-128x32-OLED-Screen---Jhongjy-Tech---Convert-to-I2C)
 
 ### 2.24 inch 128x64
 2.24 inch 128x64 No Name - 7-wire

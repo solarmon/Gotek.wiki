@@ -38,7 +38,7 @@
 
 <br>
 
-[2.42 inch 128x64 DIY More - 7-wire](2.42-inch-128x64---DIY-More---7-wire)
+[2.42 inch 128x64 DIY More - 7-wire](2.42-inch-128x64---DIY-More-7-wire)
 
 <img src="https://i.ebayimg.com/images/g/ft0AAOSwvcFcQM5b/s-l1600.jpg" align="left" height="64" width="64">
 

@@ -52,6 +52,8 @@ Here is a list of OLEDs that I have tested.
 
 ## Not Working
 
+### 0.96 inch 128x64
+
 <img src="https://i.ebayimg.com/images/g/mAsAAOSwHlRbPEAY/s-l1600.jpg" align="left" height="64" width="64">
 
 <img src="https://i.ebayimg.com/images/g/D5kAAOSwK8BbPEAY/s-l1600.jpg" align="left" height="64" width="64">

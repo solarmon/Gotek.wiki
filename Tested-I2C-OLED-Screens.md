@@ -1,4 +1,4 @@
-Here is a list of OLEDs that have been tested.
+Here is a list of OLEDs that I have tested.
 
 ## Working
 

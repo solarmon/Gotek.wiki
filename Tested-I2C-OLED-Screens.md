@@ -52,8 +52,6 @@ Here is a list of OLEDs that have been tested.
 
 ## Not Working
 
-
-
 <img src="https://i.ebayimg.com/images/g/mAsAAOSwHlRbPEAY/s-l1600.jpg" align="left" height="64" width="64">
 
 <img src="https://i.ebayimg.com/images/g/D5kAAOSwK8BbPEAY/s-l1600.jpg" align="left" height="64" width="64">
@@ -62,6 +60,10 @@ Here is a list of OLEDs that have been tested.
 
 [0.96 inch 128x64 No Name - 4-wire](0.96-inch-128x64-No-Name--4-wire---Not-Working) - Not working | SSD1306
 
-Coming soon...
+<img src="https://i.ebayimg.com/images/g/S44AAOSwTDpb45md/s-l1600.jpg" align="left" height="64" width="64">
 
-0.96 inch 128x64 No Name - 7-wire
+<img src="https://i.ebayimg.com/images/g/tm0AAOSw84Zb45me/s-l1600.jpg" align="left" height="64" width="64">
+
+<br>
+
+[0.96 inch 128x64 No Name - 7-wire](0.96-inch-128x64-No-Name---7-wire---Not-Working) - Not working | SSD1306

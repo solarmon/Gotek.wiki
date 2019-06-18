@@ -1,4 +1,6 @@
-## OLED - Working
+Here is a list of OLEDs that have been tested.
+
+## Working
 
 ### 0.91 inch 128x32
 
@@ -48,7 +50,7 @@
 
 [2.42 inch 128x64 No Name - 7-wire](2.42-inch-128x64-No-Name---7-wire)
 
-## OLED - Not Working
+## Not Working
 
 0.96 inch 128x64 No Name - 4-wire
 

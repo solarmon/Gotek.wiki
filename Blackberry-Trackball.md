@@ -4,9 +4,9 @@ An alternative to a Rotary Encoder is the Blackberry Trackball. These breakout b
 
 They have the following features:
 
-* UP, DOWN, LEFT, RIGHT hall-effect sensors.
-* BLUE, RED, GREEN and WHITE LEDs (via 180 ohm resitors).
-* Push to make dome switch (Pulled up VCC by 10K ohm resistor).
+* UP, DOWN, LEFT, RIGHT hall-effect sensors for navigation.
+* BLUE, RED, GREEN and WHITE surface mount LEDs (via 180 ohm resistors) behind trackball.
+* Push to make dome switch (Pulled up VCC by 10K ohm resistor, push to make to GND).
 
 ![](../blob/master/trackball/blackberry%20trackball%20breakout.png?raw=true)
 
@@ -20,7 +20,7 @@ Connect the pins to the J7 Pins 1 and 2:
 
 ![](../blob/master/Gotek%20-%20J7%20Pins.png?raw=true)
 
-## Select Button
+## Button
 
 Connect the **BTN** pin of the Trackball board to the **JA** pin on the Gotek.
 
@@ -28,10 +28,18 @@ Connect the **BTN** pin of the Trackball board to the **JA** pin on the Gotek.
 
 ## Lights
 
+The Trackball LED pins are the Anode side of the LED - for example:
+
+BLU Pin --- 180 ohm --- BLU LED --- GND
+
+You can make the trackball light up different colours dependoing on which of the four LEDs are supplied VCC voltage.  
+
 The Gotek has two LED lights:
 
-* L4 - Green for power
-* L5 - Red for activity
+* L4 - Green for activity (Connected to FPI5V_DSELn)
+* L5 - Red for power (Connected to DISP_DIO)
+
+The Cathode side of these LEDs are connected to the Gotek MCU on pins that normally pulled up to VCC.
 
 ![](../blob/master/Gotek%20-%20Led%20Pins.png?raw=true)
 

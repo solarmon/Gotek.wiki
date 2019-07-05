@@ -29,18 +29,18 @@ Connect the **BTN** pin of the Trackball board to the **JA** pin on the Gotek.
 
 ## Lights
 
-The Trackball LED pins are the Anode side of the LED - for example:
+The Trackball LED pins are the **Anode** side of the LED:
 
-BLU Pin --- 180 ohm --- BLU LED --- GND
+![](../blob/master/trackball/Blackberry%20Trackball%20Breakout%20-%20LED%20schematic.png?raw=true)
 
-You can make the trackball light up different colours dependoing on which of the four LEDs are supplied VCC voltage.  
+You can make the trackball light up different colours depending on which of the four LEDs are supplied VCC voltage.  
 
-The Gotek has two LED lights:
+On the Gotek there are typically two LED lights:
 
 * L4 - Green for activity (Connected to FPI5V_DSELn)
 * L5 - Red for power (Connected to DISP_DIO)
 
-The **Cathode** side of these LEDs are connected to the Gotek MCU on pins (FPI5V_DSELn and DISP_DIO) that are pulled up to VCC, and are active low.
+The **Cathode** side of these LEDs are connected to the Gotek MCU on pins (FPI5V_DSELn and DISP_DIO) that are pulled up to VCC, and are **active low**.
 
 This means that inverter circuit is required if you want to drive the LEDs on the Trackball board correctly.
 

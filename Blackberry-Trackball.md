@@ -6,6 +6,7 @@ They have the following features:
 
 * UP, DOWN, LEFT, RIGHT hall-effect sensors for navigation.
 * BLUE, RED, GREEN and WHITE surface mount LEDs (via 180 ohm resistors) behind trackball.
+  * **Note: The BLUE and RED LEDs on these boards seem to be swapped!**
 * Push to make dome switch (Pulled up VCC by 10K ohm resistor, push to make to GND).
 
 ![](../blob/master/trackball/blackberry%20trackball%20breakout.png?raw=true)
@@ -27,6 +28,8 @@ Connect the **BTN** pin of the Trackball board to the **JA** pin on the Gotek.
 ![](../blob/master/Gotek%20-%20Jumper%20Pins.png?raw=true)
 
 ## Lights
+
+**Note: The BLUE and RED LEDs on these boards seem to be swapped!**
 
 The Trackball LED pins are the Anode side of the LED - for example:
 

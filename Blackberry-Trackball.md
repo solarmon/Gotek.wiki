@@ -63,7 +63,7 @@ With an inverter circuit connected the Activity light you will have the followin
 * Trackball is lit a blue colour when the Gotek is powered on.
 * Trackball is lit a purple colour when there is disk activity.
 
-An example of how an inverter circuit works in this setup can be see at:
+An example of how an inverter circuit works in this setup can be seen below - click on the L/H switch to simulate the signal:
 
 [Blackberry Trackball - LED - Inverter Circuit](http://www.falstad.com/circuit/circuitjs.html?cct=$+1+0.000005+10.20027730826997+52+5+50%0At+112+224+160+224+0+1+0.5609535755975489+0.5914099258402605+100%0Ar+416+288+416+224+0+180%0AR+160+48+160+16+0+0+40+3.3+0+0+0.5%0AL+32+224+-176+224+0+1+false+3.3+0%0Ar+160+208+160+48+0+10000%0Ar+32+224+112+224+0+10000%0A162+416+288+416+336+2+default-led+1+0+0+0.01%0Ag+416+336+416+368+0%0At+256+208+304+208+0+1+-3.269543649757288+0.030122908066863806+100%0Aw+160+48+304+48+0%0Aw+160+208+256+208+0%0Ag+160+320+160+352+0%0Aw+160+240+160+320+0%0Aw+304+48+304+192+0%0Aw+304+224+416+224+0%0Ax+349+413+465+416+4+14+Trackball%5CsRed%5CsLED%0Ab+387+391+444+198+0%0Ax+-263+259+18+262+4+14+FPI5V_DSELn%5Cs%5Cq%5CsSTM32%5CsPin%5Cs14%5Cs(PA0-WKUP)%0Ab+33+427+330+-6+0%0Ab+27+233+36+216+0%0Ab+382+232+391+215+0%0Ax+-102+203+12+206+4+14+L4%5Cs(-)%5CsCathode%5CsPin%0Ab+547+391+604+198+0%0Aw+576+48+576+224+0%0Ag+576+336+576+368+0%0A162+576+288+576+336+2+default-led+0+0+1+0.01%0Ar+576+288+576+224+0+180%0Aw+576+48+304+48+0%0Ax+508+415+627+418+4+14+Trackball%5CsBlue%5CsLED%0Ax+121+408+277+411+4+24+Inverter%5CsCircuit%0A)
 

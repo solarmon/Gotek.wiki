@@ -1,3 +1,9 @@
+# This page is now obsolete. It has now moved to https://sites.google.com/one-n.co.uk/amiga-guides/gotek/blackberry-trackball
+
+
+***
+
+
 # Blackberry Trackball
 
 An alternative to a Rotary Encoder is the Blackberry Trackball. These breakout boards can be found relatively cheaply on Amazon, eBay, Alibaba, etc.

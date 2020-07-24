@@ -1,3 +1,7 @@
+# This page is now obsolete. It has now moved to https://sites.google.com/one-n.co.uk/amiga-guides/gotek/tested-i2c-oled-screens
+
+***
+
 Here is a list of OLEDs that I have tested.
 
 ## Working

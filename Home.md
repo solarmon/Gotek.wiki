@@ -1,1 +1,1 @@
-This page is now obsolete. It has now moved to https://sites.google.com/one-n.co.uk/amiga-guides/gotek
+This wiki is now obsolete. It has now moved to https://sites.google.com/one-n.co.uk/amiga-guides/gotek

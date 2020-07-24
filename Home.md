@@ -1,3 +1,1 @@
-Welcome to the Gotek wiki!
-
-[Tested I2C OLED Screens](Tested-I2C-OLED-Screens)
+This page is now obsolete. It has now moved to https://sites.google.com/one-n.co.uk/amiga-guides/gotek
